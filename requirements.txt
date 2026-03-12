@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────
+#  Finance Visual News Agent — Requirements
+# ─────────────────────────────────────────────
+
+# MCP Framework
+fastmcp>=0.1.0
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+feedparser>=6.0.10
+lxml>=4.9.0
+
+# Text Processing & Deduplication
+rapidfuzz>=3.6.0
+python-dateutil>=2.8.2
+
+# LLM Clients
+groq>=0.4.0
+openai>=1.12.0          # OpenRouter uses OpenAI-compatible API
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# Data Validation
+pydantic>=2.5.0
+
+# Image Generation / Fallback
+pillow>=10.2.0
+requests>=2.31.0
+
+# Database (built-in sqlite3, but add aiosqlite for async support)
+aiosqlite>=0.19.0
+
+# Utilities
+tqdm>=4.66.0
+tenacity>=8.2.0         # Retry logic for API calls
+httpx>=0.26.0
+
+# Optional extras (uncomment if needed)
+# newspaper3k>=0.2.8
+# ollama>=0.1.7
